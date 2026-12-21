@@ -6,7 +6,12 @@ Homebrew tap for [eshaffer321](https://github.com/eshaffer321) CLI tools.
 
 ```bash
 brew install eshaffer321/tap/itemize
+brew install eshaffer321/tap/secondchair
 ```
+
+## Available formulae
+
+- **[secondchair](https://github.com/eshaffer321/secondchair)** — Stateful, quota-aware failover router for local and GitHub AI code reviewers.
 
 ## Available casks
 
