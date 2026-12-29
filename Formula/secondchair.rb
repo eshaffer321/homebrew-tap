@@ -5,23 +5,23 @@ class Secondchair < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/eshaffer321/secondchair/releases/download/v0.2.3/secondchair-v0.2.3-aarch64-apple-darwin.tar.gz"
-      sha256 "8994c2379cbac320d2df83657512c09fdfa548e65986d707d4c28faf24787b96"
+      url "https://github.com/eshaffer321/secondchair/releases/download/v0.3.0/secondchair-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8e483c1f4f851188f6677e83284ed434ad7cd92a0f314fe3d047013ab11e70ac"
     end
     on_intel do
-      url "https://github.com/eshaffer321/secondchair/releases/download/v0.2.3/secondchair-v0.2.3-x86_64-apple-darwin.tar.gz"
-      sha256 "6ceb44b093560ff7797a3d460c925766d13bccefd5a7e3c66cd4e6992fd83dd3"
+      url "https://github.com/eshaffer321/secondchair/releases/download/v0.3.0/secondchair-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8e6a6834a37b97a000f6dd0fc6692e5adc55891006bb03dcb61afb81d7b49183"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eshaffer321/secondchair/releases/download/v0.2.3/secondchair-v0.2.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "766c332ce9a2cac2af3bc75a848ed2b8b564eec6ad9bc8928c018b237a8ccba2"
+      url "https://github.com/eshaffer321/secondchair/releases/download/v0.3.0/secondchair-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "23252051f6bebd9e6f7ccb9b888fe6384308117edf94fc8a1681d049d9920f1c"
     end
     on_intel do
-      url "https://github.com/eshaffer321/secondchair/releases/download/v0.2.3/secondchair-v0.2.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8735fed23dc8790c3aaae0eeeb6e6990334eeede3081b13bdcaf53bba59b683b"
+      url "https://github.com/eshaffer321/secondchair/releases/download/v0.3.0/secondchair-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4b637ad018c8fc18b5cee929dad4ad90be957a15d34cf1bb1ccde916a241c065"
     end
   end
 
